@@ -1,3 +1,10 @@
 streamlit>=1.30
 pandas
 numpy
+scipy
+matplotlib
+seaborn
+statsmodels
+IPython
+empyrical @ git+https://github.com/cloudQuant/empyrical.git
+-e .
