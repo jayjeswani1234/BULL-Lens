@@ -1,0 +1,20 @@
+# Core dependencies (install in order)
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+statsmodels
+ipython
+# Install empyrical from cloudQuant repository
+# International users: git+https://github.com/cloudQuant/empyrical.git
+# China users: git+https://gitee.com/yunjinqi/empyrical.git
+git+https://github.com/cloudQuant/empyrical.git
+# Test dependencies
+pytest
+pytest-benchmark
+pytest-sugar
+pytest-cov
+pytest-picked
+pytest-xdist
+parameterized
